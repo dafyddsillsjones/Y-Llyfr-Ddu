@@ -178,9 +178,10 @@
     }
   ],
   "daily": {
-    "2026-12-20": "uOXHiAm53HE"
+    "2026-12-20": "uOXHiAm53HE",
+    "2026-12-21": "LP8VjgrvmFo"
   },
-  "checked": "2026-12-20T09:08:47.893205+00:00",
+  "checked": "2026-12-20T19:32:23.078071+00:00",
   "sources": [
     {
       "name": "Premier League",
@@ -220,12 +221,12 @@
     }
   ],
   "news": {
-    "checked": "2026-12-20T09:08:52.520681+00:00",
+    "checked": "2026-12-20T19:32:26.291645+00:00",
     "sources": [
       {
         "team": 0,
         "ok": true,
-        "count": 25
+        "count": 24
       },
       {
         "team": 1,
@@ -240,7 +241,7 @@
       {
         "team": 3,
         "ok": true,
-        "count": 6
+        "count": 8
       },
       {
         "team": 4,
@@ -250,7 +251,7 @@
       {
         "team": 5,
         "ok": true,
-        "count": 9
+        "count": 7
       }
     ],
     "items": [
@@ -274,7 +275,7 @@
         "team": 0,
         "category": "medical",
         "title": "Tottenham Hotspur receive double injury boost ahead of Liverpool clash",
-        "source": "Yahoo",
+        "source": "Yahoo Sports",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkp5NlhCNjhjZFRwSWxkYzMxNVRJdlFiak9ZbmhKRHF2SEVwUEp0enpRVDFwdFBpX045YU4yOWk4RGtWdm9DT2ZzVGxYcEY5Y3liQVg1VmpqMGx6Y2R1blZQcnU0RVdiVE93TXU5VTZUdDRFV3ItNHNyY0pWS3F5Nmh5bDdCSGZkdndUNHROS2c?oc=5",
         "published": "2026-12-18T18:50:00+00:00"
       },
@@ -321,6 +322,14 @@
       {
         "team": 3,
         "category": "medical",
+        "title": "Milan eyeing Napoli’s Rrahmani and three other targets after Gila injury",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnl0MWkzaDB3VHNLYnE1cmlVN2xuSnJDbTNRWWZxNncyYWpmWnZ0XzdBQUozTi00V0cxNy1BME5WSGVrUlQxd0REWmp3THdEd2dscnVKZkVLcDBHRmdJaVkyRm5panNlMTRSMkd0QzI0bjlQNTc3TzlhZFZscnlFY3ZzUktRQ2FXdWNSTGgzbXhoUWRU?oc=5",
+        "published": "2026-12-20T17:43:00+00:00"
+      },
+      {
+        "team": 3,
+        "category": "medical",
         "title": "Napoli suffer new injury setback as Giovane stretchered off",
         "source": "Football Italia",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pS2EyXzIzQ28zMnZfcWVzVXo1Q2h0QkRxN094WU5MUEgtQlVmbGRUN296QjBvakFicENVQVJ4TkttR3VPZWU0VzQ1QXFWemV4a0M2czFiVTR3VGJuWXF3Ull3emdjcE1LOGYyYXh1d3Z1YzdfczRwNXJ30gF_QVVfeXFMTmRHeUw2R0hybGloN3U2RkcxODdnb0dpWFFpZ1psU3Y3YThpOUhnVTFsaUFDTHFtV1RDcnExWktxOHN3MTBxbkNQYTd5TWJ6TUo3Ujd4TnR5c3pXRXhta0s4RVcwOU1oaWhjOEN4ZXFnMjdPTG00aDh5NWhxdDZSYw?oc=5",
@@ -330,7 +339,7 @@
         "team": 3,
         "category": "medical",
         "title": "De Bruyne and Beukema suffer fresh injuries at Napoli",
-        "source": "Yahoo",
+        "source": "Yahoo Sports",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOblhzTnhrbjZhMU9LNUpzdWhzZkdEcXZRcnMtSEFyVmE1cE5ldFFtWS1oLTE3WF9KRVJOTWh2Tkg0Q3NQTnpoaUxDai14X3lLYnA1YTNLSEVueWhIX3FsVVBaUmVGYlBheVFucDlucjAxSm5HMGRnRVI2N0FseE5YcTNtTzhiMGxJOWxRcw?oc=5",
         "published": "2026-12-15T15:17:00+00:00"
       },
@@ -344,19 +353,19 @@
       },
       {
         "team": 3,
-        "category": "medical",
-        "title": "Allegri on ‘hasty’ Napoli, De Bruyne injury update and 1-1 with Milan",
-        "source": "Football Italia",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZbGdBb0NFWHYxb09TUDE2TlVKb2ktZ3JLTkxQSklGUmJWRkJLc0lGb3A3WWU5ajJMNTBsVWRSdk5Kc2ZYTDFXRnV4by1FdEhYMnV5R2dvUlpPdWtqMTJCQk9GYlgzQ0FuQnZGN3pEQWdPU3NEVkZUR1lqaTB0Z9IBgwFBVV95cUxQUHFHUmJadjFDUE9jOVZwMXhQelJjM05YZlowSjQwMXFzUzFmbkFQRjBoR1NYc3ZLbXVXV2lzMGo1VzVMVkhTYVVRTWxRWmZnZzl0cU5PUG91d19qR0tYMEZtNXV1d1Q3bWYtaER4Z3ZlYWs5RkhYMVlILU1NaGZKVTBtZw?oc=5",
-        "published": "2026-12-13T22:55:32+00:00"
-      },
-      {
-        "team": 3,
         "category": "bad",
         "title": "Scott McTominay left bloodied by violent Napoli brawl as shown first red card of career",
         "source": "London Evening Standard",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOVppQ0xueHpLRzdQck1XU2JFLXZTSl9yczh3UzFQbU5mazZBSldJZHo1b3JzR2FJU09adXNPOGZpUXF6RE5OXzdnX2tZY3JuWVBla0NaM1AxeEJkS0IzeERFVzRIYXBFQzhPQlA0cGh2VE5zWllYMHN1dDZXN0g4XzZGZEZJOHU5NGdkNTRsbkg?oc=5",
-        "published": "2026-12-17T09:48:33+00:00"
+        "published": "2026-12-18T13:32:45+00:00"
+      },
+      {
+        "team": 3,
+        "category": "bad",
+        "title": "Napoli 1-1 Fiorentina (4-5 pen): Scott McTominay apologises after first-ever red card",
+        "source": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SUHB2SFVGanVlZVdCSmVfUkZOX25oa1d6QmFDaXI5b2E1UWJBS1U1cU5uUTBHWGxvUmFvck40QW8tdkVTdDZva3U5eWQwcmFzZVpCTXZ3aWl5RTVsbjQ0TF9zQQ?oc=5",
+        "published": "2026-12-16T08:00:00+00:00"
       },
       {
         "team": 4,
@@ -377,14 +386,6 @@
       {
         "team": 5,
         "category": "medical",
-        "title": "Castello Lukeba Doubtful For Dortmund Clash As RB Leipzig Receive Maxime Estève Injury Boost",
-        "source": "Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaFR3ZHVUTUlja0VTMG5XQlRNX25jZjJGQXpWbEJfSkxBMTBUbG11MVBqR1gwSnZoSVRhV1lhcE4zZEFxeUt4ekYwOVh1UGUya2tXaGVGTVdnd1FHS3JIVTBldXdjZS1Hcjc5bmk1TWhzTl93dEJjUElzeUFmMFpCRVZJLWs1NHlzajk3cTB2M1h6eGQ3T0dkZG1mNA?oc=5",
-        "published": "2026-12-14T22:00:02+00:00"
-      },
-      {
-        "team": 5,
-        "category": "medical",
         "title": "Long-term absentee Justin Lerma returns for Borussia Dortmund",
         "source": "Yahoo Sports",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd2FDTkFfNTNnRFJ3d0w1cGJJc1F4dHJxWjZXaUp5RU9lRmxkR2xTOG0yUEIta2IwMDZKcEJ6U2pjekxVaXhVSVFnRTFnV1h6dnczRU5ITlQwWmJ1OWNoNTdSbkN0NmVsY1JTQXpEamxEdnJWaEVvTnBJTDdOT0hwZk1rNkZQX1dxRjAzMDRmSTVuVzhaNkVLNE42MA?oc=5",
@@ -396,6 +397,14 @@
         "title": "Injury blow for Bundesliga leader Borussia Dortmund as Kobel sidelined until January",
         "source": "Sportstar",
         "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ0hsQzFMdHA2dk9SRDNsYnV0S09ZbWFBTHhNakJabDJlUXQzY21ZTWxNdlhoRXd3aXM0aTF1bTBuRkFfTFRueTdMSEV0Rkp4ZGd0elV5M2NLckpsV0FPNGNfVXhoZHJKSFhpdUJoenFBcnhCbVlRZ0dUVXpXY1dTWFdYaTN0NEs0a0lheEx6OWF0VmdhTkZrNHlwYWdidU9RcTU2REpheXhkeEs5eDU3ZEZlcE02VHZXOG0zYkdUYmxqRjhIdVV1dVNDR3psUWduWUwweklCRjU4c0NoX0k4SXlFdE9ZWHZN0gHvAUFVX3lxTE01STh6QnhvU3BpTzhYYllRQm5kMmpKMW5zeEZKWW5LRjhPcllCZ3AzdUdfT0NIQlQwbWxSOXpKQmloVXJCYi1iOTBzNFJIcV9jVV90d0JUOGNnMlhDV0xFN2RYLWoza0hubW5Eei0tSVNuWHlSR0NaR2xudEt3RkxYUjZDMDVJb1lCOXRtUzh6NjF2OGRTN0p5OF9NdUFkcmhCMnpPUTVJTEstZGlVYVdGb1lFSVRLOExBd2Y2Z01HVE40R3RDcl9FRUdNRUx5R3VUcXI0d3l3NjlZaHZ0Nm1oZWwyTmpGOTRZenpmLXk0?oc=5",
+        "published": "2026-12-10T08:00:00+00:00"
+      },
+      {
+        "team": 5,
+        "category": "medical",
+        "title": "Borussia Dortmund vs. FC Augsburg preview: Injury-hit hosts face tricky test",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkkwdWlHT1loeXRCTGhSZUpETWUwcndyV0wwMEtyQUkxNS1oUXhET19Za1ZiaEthRGc0aXFVSFRhVTY4RzNoRkJ5akliU3pxSE5Ea1U0a0lYLXpnUGp3TWZfOElUTFZfSVJacHBHM2NodnpyYWliWXpweE0tS1ZjS2FCalNBYXB0SEE5WGhFaHMzUQ?oc=5",
         "published": "2026-12-10T08:00:00+00:00"
       },
       {
@@ -415,5 +424,195 @@
         "published": "2026-12-19T18:25:52+00:00"
       }
     ]
+  },
+  "media": {
+    "coridor": {
+      "name": "Y Coridor Ansicrwydd",
+      "site": "https://www.bbc.co.uk/programmes/p07jh2vj",
+      "items": [
+        {
+          "title": "Pwy sydd am achub Man Utd?",
+          "published": "2026-12-17T11:00:00+00:00",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ptq4p1.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0ptql4b"
+        },
+        {
+          "title": "Cwtch mawr i Klopp",
+          "published": "2026-12-10T11:05:00+00:00",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0psgm53.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0psgqzp"
+        },
+        {
+          "title": "Jab jab, bang bang",
+          "published": "2026-12-03T11:00:00+00:00",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr6smt.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pr6t5v"
+        },
+        {
+          "title": "Darbi ding dong",
+          "published": "2026-11-26T11:00:00+00:00",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pq079t.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pq0dk8"
+        }
+      ],
+      "ok": true,
+      "checked": "2026-12-20T19:32:46.958461+00:00"
+    },
+    "rest": {
+      "name": "The Rest Is Football",
+      "site": "https://www.therestisfootball.com/",
+      "items": [
+        {
+          "title": "Mikel Merino \"Arsenal want to create a dynasty\"",
+          "published": "2026-12-18T03:00:00",
+          "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT8783138967.mp3",
+          "link": "https://www.therestisfootball.com/"
+        },
+        {
+          "title": "Is Raphinha the Best Striker in the World? The Magic of Mourinho & Bayern in Crisis",
+          "published": "2026-12-16T03:00:00",
+          "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT1904529894.mp3",
+          "link": "https://www.therestisfootball.com/"
+        },
+        {
+          "title": "Palace deal Man United a huge blow in relegation fight",
+          "published": "2026-12-14T16:45:00",
+          "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT8111267365.mp3",
+          "link": "https://www.therestisfootball.com/"
+        },
+        {
+          "title": "Mbappe & Real Madrid leave Arsenal in the dust at the Emirates",
+          "published": "2026-12-11T03:00:00",
+          "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT9393444234.mp3",
+          "link": "https://www.therestisfootball.com/"
+        }
+      ],
+      "ok": true,
+      "checked": "2026-12-20T19:32:46.958461+00:00"
+    },
+    "chrismd": {
+      "name": "ChrisMD",
+      "site": "https://www.youtube.com/@chrismd10",
+      "items": [
+        {
+          "id": "XkEYjBHgogc",
+          "title": "Scoring 1 AMAZING Goal at Opposite Ends of the World",
+          "published": "2026-11-25T21:12:24+00:00"
+        },
+        {
+          "id": "_7FNiMrfP8s",
+          "title": "Every Time You Score, the Stadium Gets Upgraded",
+          "published": "2026-10-28T16:05:49+00:00"
+        },
+        {
+          "id": "Sf9y2YkNrAY",
+          "title": "We Recreated the World Cup’s Most Satisfying Goals",
+          "published": "2026-07-09T18:42:10+00:00"
+        },
+        {
+          "id": "Z5wW1ioIYI8",
+          "title": "Last to Miss Penalty Wins World Cup Final Ticket",
+          "published": "2026-06-24T16:28:16+00:00"
+        },
+        {
+          "id": "7SUuecsHstg",
+          "title": "FOOTBALL PUB GOLF: AUSTRALIA EDITION",
+          "published": "2026-06-03T15:29:05+00:00"
+        },
+        {
+          "id": "-_zKAikPWuM",
+          "title": "Scoring 1 AMAZING Goal DRUNK vs SOBER",
+          "published": "2026-04-17T20:25:11+00:00"
+        }
+      ],
+      "ok": true,
+      "checked": "2026-12-20T19:32:46.958461+00:00"
+    },
+    "gossip": {
+      "name": "Google News",
+      "items": [
+        {
+          "title": "Championship news, transfer latest and gossip plus EFL updates from League One and League Two",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb2VkdWxmNGtNRDdpWXJfbDgwakQxYmV4eE1GNDdFbmdaVy0yeGJYQTQ5MXJETXVObW1xcW1FSUFOU2NxRU5ydzQzalk2REJ3YjRzdEFCNjRIbktsWmh5a1pGZ0JNUDdxa2ZYMW5qZnY0NGlBbE1PRFJ6NXpUWVJhUVpTUWhwOG1NRFQwamFpU0VMam9kakR3ZHRYSHhhajJBcGowSzgxTHJDYWxXRkFQbktRZFVfRW9xU18tQmt3bWtGVnpGcXRLVEFwa2o2REx3TVpWeDRrdE9hNmRIZ1lz?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-19T20:59:09+00:00"
+        },
+        {
+          "title": "Tottenham transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWVp3WUhtRmhYc2JBU3ZFTjB6bzlqWTYwcEE1T2tCeVIySGtjTzljdTNVQ3pjSkdqbXY2b1lsT0tNWEk5cW9NRmNfS1RRVy11cFJxT082dEFDdld3X1QxQmhENXJMMzAxOEIyQ3hsSzhtLWNhWXVqa1lWazZKYThqT2J6bHFuQVRhdTk0a1ByaFhOMEZUYjlPVmRHX1BYdDE0WUpGVXNXcTFyRmcwNGJpc0tZVFV0VVQ5OG1QR090bktnRUp1TzZZT3FST0hpX3k5eGVIYkFFbHFsVEtXcXc3b2ZOWVJ5ZzdRQW9QT0pCRQ?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-19T20:49:24+00:00"
+        },
+        {
+          "title": "Hull City transfers, latest news, rumours and gossip: Live updates, goals and highlights",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEt5MVJXa0ZrZWRROUtnMVdEeUJ5OGJKMjRvX2hIVVRyWHl1TDJnOFpXS0o5eEEwaGtXZ2RMamNEMDZXdUZRMGozeVdVSUpWblpwQkhKQy1ILVM5b2hrZVlTRHVFRnhGY2Z5ck94dkQ3dXFySzRxWUE3dkdqclFjTUQtUW9pNkdrTFZRd2k5UXhQS1hlMksxNVF6czh4dzJXZThDaE5JMmtyOV9aSDZXaDJMMXRtWmF3bzlEZXU5MW1aYjEtN0h1ekJWbzZnSkkxdTRZcw?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-19T17:11:06+00:00"
+        },
+        {
+          "title": "Brentford transfers, latest news, rumours and gossip: Live updates, goals and highlights",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQVBUZXpaSE00dWtkQTFNZ2U1QmZHRG04djlRLWNUWlQwb25vbnBkQnJfVWZOMEdXckswRDZRU2wtQi1POHk4ZUo5MDBfQVVDWWNJQ01uLV81cUpUYVA5R2dJZmRhX2VaRTFtbDNLWEthLVp4VVdodXdSNTE1MlZ5NmRSMHNZbUlRZHlxWWpQSVNnbnEzS0VRdTJBUnRaVDM3bEdGd1dEX21pSEpKZ281Vm1Hd19UTnBmU2FCUlhHVllBRHlzcmkxdllsbmZMb1RWeW50Uw?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-19T16:36:26+00:00"
+        },
+        {
+          "title": "Newcastle transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQektvRWxpTEZNU1Z4Yi0yOVJwYWdTc2hzbDFYT2I4eGhBVFEzQkNpTzFmUTgtRFVDQ2xfRTFaTldaQkFHblNjd0xmSXAybWpyNHFYaC1TbFppNV9BZDJ3SENqSVlDY1NIclNwTE85ZUszM25MeWZ0eTlrOWxXWDhOdEpDcEVxVDVjaU5tbzNkR085c1ZmMGduc3gybVdZMHgwUmxIR29aa3oyWEJxd2RrYzZoT19ub01CMktIWGFLYS1fUURieGtqRVJLMFAwME1UZ0Fhd1AwQW4xbTIycUJmWjRCY3B3RmtPS3NPLVB2Zw?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-19T15:00:30+00:00"
+        },
+        {
+          "title": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVGxETjVqU2RwQ2J1N2o5MHliQkNSM2lLejh6TGN1UjIyTnZ3R3YyZVlQM0NBZ3dVOXF0Wk5yWHpvRl9zcmpmU2plOXRZeEhULTJuZGo3TDg2ai1SaUZObl9Md2IzUWUzNVU4LXhRWEhoeHhRZDFYb0x5T2F5dGFqZlZRWEhGZE5NTjNLdEpUSFV6bFJFM3BaQnZYU3p5OEJsMTJHS0xNbGlwbzZWM3o5a2FlUEZ1ZEtjaUIzdWxUaEdzNlcyNGMtTGE3N0FnN1pCZnk2TjBoZ1dnQUxyWUhLb0VFYWF0VC1VMDJiZQ?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-19T12:00:10+00:00"
+        },
+        {
+          "title": "'Rangers' Danilo faces doubt over Botafogo future' - gossip",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ycUd3cHBGYzZHNzA0RHBRaTVXRzA2OGFDM2EyNDFYTERMekViUmxVQ19WY2gtYkxwZERXYkhoZWFTNzVCam9pWnBpaFFmNnN4TEhKMnpzNmloMHhjbHh4U2ktN2tyTFdr?oc=5",
+          "source": "BBC",
+          "published": "2026-12-19T08:12:45+00:00"
+        },
+        {
+          "title": "Transfer Centre LIVE! Football transfer news, updates and rumours",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-18T21:02:39+00:00"
+        },
+        {
+          "title": "Scottish Premiership news, transfers, rumours, gossip and more",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHlJWEtxaXQtTGxoM0w4SE1XSUZ6ZTFqbzlsalJxUXZyRVJIbmpUajYxWlhDWWNjUTBzSXZ2dkoteUowbWNzdFZXUGtUZmNuMmxFZXBPckpTWFpMVHlENXpualpqblN5TnZSVmNpRUl3X0ktUGk1VjVsWWhyS1NweTFKRFYyMmtieXFqVzRIdERsYlBzbXdEa0YtenYzWTRkWXdueW5zVVhtd3VUTHYxOUg2NA?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-18T16:30:18+00:00"
+        },
+        {
+          "title": "Everton transfers, latest news, rumours and gossip: Live updates, goals and highlights",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM1E1YmRUQmtLR0s5MkFmQUE4d1dBbDFpR3M1VFNFZ0pOS2VEbEpuVUdMa1IzQ0J4bmJHdTVha1BNSXliR1lGVXF2OHdkWURBWnpEUVE3V09wTE1PdDVtZWJlc2Z3UENNY0hGSURIWENkOHhsNDBnd3QweEFST0xqMVgzTFFiWUxZLWFsWDRaTzNiUDRUbkl6S2FrNE1HSmpGcFEybEhSeUZPNndfLTlrMFVUQmpudjFTSl9EUUpEZUNkVzNDZzhQdURjcG1pZkFxRVE?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-18T15:07:04+00:00"
+        },
+        {
+          "title": "Sunderland transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNmxZaHNHekZGb1hRNjR3bVkwRHBzd0V5OUZPT05YNG5WZVhaNTdPcU9Wa1BCZks3S2VianpqWUJOOGlBYjJRS1F0YUhRcC1BOWZGaTNQMWNkVF9IclJzUzJVVlQ3amxEQlJIOE1OTDQtVGpsN0dsWGs1bXJpd0dUdVIya3M2VmdGV2I2Wi1JcVhoTV8wbGVJRHBNY1ZmTGRHSTE4cFc0WHBwM0RyZk9HQmZIU0hlblZuT0Z3RTdWMWxlaFFZQlNYOFdTenhXeHoyUHlJeHJxN0lMU2E0cmRqY0lzcWVOMDdhMUdVVnRxNUs?oc=5",
+          "source": "Sky Sports",
+          "published": "2026-12-18T12:15:18+00:00"
+        },
+        {
+          "title": "Johannes Schenk addresses Bayern Munich transfer rumours",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUmktZTM2bEdsaE12Sm9IYUJidGhwS1NmRFkzQXIxOUxtdjJmOHVrN1ZzQXRiVE5GVW9mZTdWZXhWRzkwQmkwMEFQYWp3dTlUZ1g5djVhZFVKVVZ5Rlg4eEVmcDNrckZxUkRoRW1IREx5RURwUlA3Rnd1SjhBbWRvZHFaUWtSVDUtUVdlVjJQcEpDaDNLUUp3VnhmdllJRGRVQTBmaG1hQ3djclFsWldSR0Q0Ti1zaXJPMTY5cmpCdklCSmNtNHV5MkJrQXpwT3YyeWNveHJPVHFMbld5RkZJ?oc=5",
+          "source": "Goal.com",
+          "published": "2026-12-18T11:23:35+00:00"
+        }
+      ],
+      "ok": true,
+      "checked": "2026-12-20T19:32:46.958461+00:00"
+    }
+  },
+  "wil": {
+    "day": "2026-12-21",
+    "cy": "Wil Williams yma. Croeso i’r Llyfr Du. 6 o ran cardiau melyn, yng ngemau diweddaraf 5 o’r clybiau. 2 o ran cardiau coch, yng ngemau diweddaraf 5 o’r clybiau. 49 o ran camweddau, yng ngemau diweddaraf 5 o’r clybiau. Wel, bois bach, mae gan y dyfarnwyr ddigon i’w wneud. Nadolig llawen i Oban!",
+    "en": "Wil Williams here. Welcome to the Black Book. 6 yellow cards across the latest recorded matches of 5 clubs. 2 red cards across the latest recorded matches of 5 clubs. 49 fouls across the latest recorded matches of 5 clubs. Well, lads, the referees have plenty to do. Merry Christmas, Oban!",
+    "coverage": 5,
+    "latest": "2026-12-19"
   }
 }
