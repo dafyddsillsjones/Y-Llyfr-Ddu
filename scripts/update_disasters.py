@@ -78,6 +78,9 @@ def main():
     data['sources']=[s for s,_ in results]
     data['checked']=now.isoformat()
     choose(data,day)
+    from news_feed import refresh_news
+    data['news']=refresh_news(data.get('news',{}))
+    print('News sources:',data['news']['sources'],'items:',len(data['news']['items']))
     FILE.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
     print('Archive:',len(data['clips']),'daily:',day,data['daily'][day])
 if __name__=='__main__': main()

@@ -180,7 +180,7 @@
   "daily": {
     "2026-12-20": "uOXHiAm53HE"
   },
-  "checked": "2026-12-20T08:42:59.120371+00:00",
+  "checked": "2026-12-20T09:08:47.893205+00:00",
   "sources": [
     {
       "name": "Premier League",
@@ -218,5 +218,202 @@
       "matches": 0,
       "ok": true
     }
-  ]
+  ],
+  "news": {
+    "checked": "2026-12-20T09:08:52.520681+00:00",
+    "sources": [
+      {
+        "team": 0,
+        "ok": true,
+        "count": 25
+      },
+      {
+        "team": 1,
+        "ok": true,
+        "count": 0
+      },
+      {
+        "team": 2,
+        "ok": true,
+        "count": 2
+      },
+      {
+        "team": 3,
+        "ok": true,
+        "count": 6
+      },
+      {
+        "team": 4,
+        "ok": true,
+        "count": 1
+      },
+      {
+        "team": 5,
+        "ok": true,
+        "count": 9
+      }
+    ],
+    "items": [
+      {
+        "team": 0,
+        "category": "medical",
+        "title": "Tottenham Hotspur receive huge injury boost ahead of Liverpool clash",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNmVJR2dQVGJVYllDS01jNWlEQWZOMGFlSWVQNGRpWEZ2QWxTcTZvYjZSemZ6elhTZXg4bHBITkQ2SnJXQzAzZ1l2NmZUMG1hQm5JUW5uR1prcGpoZjZhWUIwSi1Da2tHMEdGTy1EQ2VzVTVoUjhPd2hGQlRkR1hNbG9FLTdGUDdBSGJ3QXN2cVg0ZWo4Q1J3aw?oc=5",
+        "published": "2026-12-19T09:05:22+00:00"
+      },
+      {
+        "team": 0,
+        "category": "medical",
+        "title": "Roberto De Zerbi delivers double injury boost as Tottenham prepare to travel to Liverpool",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOE5JTkd1UEhlYXUxcEVKU1Y0M3FhaTR2MExCYkZaVDltS1czZ3UyUk9UdVhTVmM0THBCdDRqSFFRTDBVY2NGeFlwUVFSQnJaSERBYWZMVERDVkE3UF91cDNSN1V1VkZST2VEWWY0VjBrR2NNSV9sSEZkdW9BWGRVZHNPWjNQa2tiNnBVRmdtYmgxOGlfdE1V?oc=5",
+        "published": "2026-12-18T20:40:26+00:00"
+      },
+      {
+        "team": 0,
+        "category": "medical",
+        "title": "Tottenham Hotspur receive double injury boost ahead of Liverpool clash",
+        "source": "Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkp5NlhCNjhjZFRwSWxkYzMxNVRJdlFiak9ZbmhKRHF2SEVwUEp0enpRVDFwdFBpX045YU4yOWk4RGtWdm9DT2ZzVGxYcEY5Y3liQVg1VmpqMGx6Y2R1blZQcnU0RVdiVE93TXU5VTZUdDRFV3ItNHNyY0pWS3F5Nmh5bDdCSGZkdndUNHROS2c?oc=5",
+        "published": "2026-12-18T18:50:00+00:00"
+      },
+      {
+        "team": 0,
+        "category": "medical",
+        "title": "Team News: Liverpool vs. Tottenham Hotspur injury, suspension list, predicted XIs",
+        "source": "Sports Mole",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRWZKbm9zS1dxd0sxOE1RNVN1cE94bDRUdjhjdllfblZGR1FLYm9FVF9QTExMeEFYS3NxZHNIdTcwLUpxMUZOSlpSMHJ6b1hGRTJWQ1VxblN2aWR5VHFCd1AyeGdRaEpXemc0bUdkYmJVX3pCV1gzQXVIaHV6NHk1TjJUdG9LbURZZFRjdFU0a0JqRGxEbGVDOXR0X1Fid1dzRHJNOE5abXVmR2pHam9hNGN1QVpuR3g0WnNHc0tLZDN5MEsxTXFXSzR5V1FHQQ?oc=5",
+        "published": "2026-12-18T17:30:00+00:00"
+      },
+      {
+        "team": 0,
+        "category": "bad",
+        "title": "Roberto De Zerbi questions VAR after Tottenham denied ‘clear penalty’ against Liverpool",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWmlZckszOVJFblFleG9tQXhKbXB0aUhSQTdaY1NhUklFNjMxbkNmYUdqTXNQUEI0b2RKakZGQlRvc3ZuUlM5T0NmRnhfNHcwSDBzcmtsZDI0QTYteDk1NkhTelphN05LTi1jcmxwOTdIajNhRk1CV0g1ZjhLOFRVU19PT3EwdDhidTJkUVRlMnlzLU53QWFDQg?oc=5",
+        "published": "2026-12-19T21:44:00+00:00"
+      },
+      {
+        "team": 0,
+        "category": "bad",
+        "title": "Tottenham Hotspur player ratings vs Hull City: Antonin Kinsky own goal compounds miserable night for Roberto De Zerbi",
+        "source": "Goal.com",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2ozUDIwZ3ZTdnJ1SjE4ZlZTakNSWDFKUlZCQXBRQTJhVmZmb0NiVXJkWnNuWnBuTkxhLTdKTkpUYm5LeWh4UjRta3M3V2FJTVVrUTJPeU9qNnE2TFpZVVNmTjJLZ2gzSkp3dkYtLW8tNHJsS2hxa2hDWVotTE9uVTV1aVZjNTBDajZFMVNHM1R4dno1Rm1KZzcyN3BIakQ2WFU3aEROVFJfN09YSUJ6cC1JMzJBMlVycUdqZmVCOXBiTEl5dkVRSXZaaFZpZw?oc=5",
+        "published": "2026-12-14T22:06:26+00:00"
+      },
+      {
+        "team": 2,
+        "category": "medical",
+        "title": "Wrexham Injury Update: Return Dates for Seven Players Ahead of Bolton Clash",
+        "source": "Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjE1SEtOWHJYZ3pibkl5QkNLQnN2TmFDV3NMLThtNDJ4SjhnRzZsOXBUQjN5dm94R205QWJSODJrOFhZbkVyazNZMm02RGRuTEZxb3lvODEtSjAzNE5Fa0ZhOEVHQWNZbzZrVkotRGhyTmJaS01CSW9wbmhuRVpMWGJZcmZMaXdx?oc=5",
+        "published": "2026-12-10T08:00:00+00:00"
+      },
+      {
+        "team": 2,
+        "category": "medical",
+        "title": "Ben Whiteman: Wrexham midfielder's foot injury not as serious as feared",
+        "source": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tQXRVSEs4WFM5aGFocThVVzZpQ3ljdzE1dFU1SHFuM3Rpc3ZoRjd2cUhZZmN5SElaX0RoS2FvX21IekJxemVOME9vSWhfaUh2TzM5TVNXWTY2NFhJOC1HeTgzNGd1UHd2?oc=5",
+        "published": "2026-12-07T08:00:00+00:00"
+      },
+      {
+        "team": 3,
+        "category": "medical",
+        "title": "Napoli suffer new injury setback as Giovane stretchered off",
+        "source": "Football Italia",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pS2EyXzIzQ28zMnZfcWVzVXo1Q2h0QkRxN094WU5MUEgtQlVmbGRUN296QjBvakFicENVQVJ4TkttR3VPZWU0VzQ1QXFWemV4a0M2czFiVTR3VGJuWXF3Ull3emdjcE1LOGYyYXh1d3Z1YzdfczRwNXJ30gF_QVVfeXFMTmRHeUw2R0hybGloN3U2RkcxODdnb0dpWFFpZ1psU3Y3YThpOUhnVTFsaUFDTHFtV1RDcnExWktxOHN3MTBxbkNQYTd5TWJ6TUo3Ujd4TnR5c3pXRXhta0s4RVcwOU1oaWhjOEN4ZXFnMjdPTG00aDh5NWhxdDZSYw?oc=5",
+        "published": "2026-12-16T21:06:48+00:00"
+      },
+      {
+        "team": 3,
+        "category": "medical",
+        "title": "De Bruyne and Beukema suffer fresh injuries at Napoli",
+        "source": "Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOblhzTnhrbjZhMU9LNUpzdWhzZkdEcXZRcnMtSEFyVmE1cE5ldFFtWS1oLTE3WF9KRVJOTWh2Tkg0Q3NQTnpoaUxDai14X3lLYnA1YTNLSEVueWhIX3FsVVBaUmVGYlBheVFucDlucjAxSm5HMGRnRVI2N0FseE5YcTNtTzhiMGxJOWxRcw?oc=5",
+        "published": "2026-12-15T15:17:00+00:00"
+      },
+      {
+        "team": 3,
+        "category": "medical",
+        "title": "Frustrated De Bruyne forced off injured in potential final home game for Napoli",
+        "source": "Football Italia",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KLUpUbXY0bzQyVlB6ZlFxWGtLck4yUXhiNGYwaTk2TS0wcVNXUVY3SjBIMGJKSkpHVjZtSHBuQnF5WXdDM0pjNlpFQldmMGNpNWt3QnBYSGF5VkgwNDQ1YU1XdEVnWUV1SjBaRmZ5SjZ0NmVGdGlTTzMxc19RZ9IBgwFBVV95cUxQbTdlQ3dBZF9IU2tvZUlDaExPN1FLTmhBSFk3dFpqZzR1b29xcV9yWmVEOV9rWGVDbVo5VDk5Q2UwaEU0Q3VRQTRlcWVTMDdDTUlxSjZQVWl3QU5wRnJ5MEswNFVBcmVyd25PQnI4ZTk5ZGpHNjAxMVJmajhpUGRfdGx2cw?oc=5",
+        "published": "2026-12-13T22:55:32+00:00"
+      },
+      {
+        "team": 3,
+        "category": "medical",
+        "title": "Allegri on ‘hasty’ Napoli, De Bruyne injury update and 1-1 with Milan",
+        "source": "Football Italia",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZbGdBb0NFWHYxb09TUDE2TlVKb2ktZ3JLTkxQSklGUmJWRkJLc0lGb3A3WWU5ajJMNTBsVWRSdk5Kc2ZYTDFXRnV4by1FdEhYMnV5R2dvUlpPdWtqMTJCQk9GYlgzQ0FuQnZGN3pEQWdPU3NEVkZUR1lqaTB0Z9IBgwFBVV95cUxQUHFHUmJadjFDUE9jOVZwMXhQelJjM05YZlowSjQwMXFzUzFmbkFQRjBoR1NYc3ZLbXVXV2lzMGo1VzVMVkhTYVVRTWxRWmZnZzl0cU5PUG91d19qR0tYMEZtNXV1d1Q3bWYtaER4Z3ZlYWs5RkhYMVlILU1NaGZKVTBtZw?oc=5",
+        "published": "2026-12-13T22:55:32+00:00"
+      },
+      {
+        "team": 3,
+        "category": "bad",
+        "title": "Scott McTominay left bloodied by violent Napoli brawl as shown first red card of career",
+        "source": "London Evening Standard",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOVppQ0xueHpLRzdQck1XU2JFLXZTSl9yczh3UzFQbU5mazZBSldJZHo1b3JzR2FJU09adXNPOGZpUXF6RE5OXzdnX2tZY3JuWVBla0NaM1AxeEJkS0IzeERFVzRIYXBFQzhPQlA0cGh2VE5zWllYMHN1dDZXN0g4XzZGZEZJOHU5NGdkNTRsbkg?oc=5",
+        "published": "2026-12-17T09:48:33+00:00"
+      },
+      {
+        "team": 4,
+        "category": "medical",
+        "title": "Real Betis dealt injury blow during Como clash",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZEtoaDBFaUtqMlk2azdFZVBsajFDb1R6UDVrM2tRWFpWcllZSWhiU1FfcTQ4ZjYyMWdTdEliQ3YxY0N2Q1R6ZF93RHNHZlJfVGl3N0w0LUNKWFp6Yl9Wc2NHRHp6VVJMbjhkcFctY1F6SktlMURiN2gtRUpoaWRNUElISlg3MmtkVXJKVQ?oc=5",
+        "published": "2026-12-09T08:00:00+00:00"
+      },
+      {
+        "team": 5,
+        "category": "medical",
+        "title": "Dortmund handed injury boost ahead of Leipzig trip",
+        "source": "Bulinews",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzZ3Vvb0I4eHdkUTNXeVJlNV9yVVhKalVTdXlBeWNIY0ViWkNaMFpzTVRZMW40SnJkWDQwOGMzNmhoWDZ5V1dZbC1KcEh3ZXBwMC1XVERIemhsNGkwRjk0MkxUMjVmNGduYThDaDYzSG9tY2h0bUhV?oc=5",
+        "published": "2026-12-17T13:41:00+00:00"
+      },
+      {
+        "team": 5,
+        "category": "medical",
+        "title": "Castello Lukeba Doubtful For Dortmund Clash As RB Leipzig Receive Maxime Estève Injury Boost",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaFR3ZHVUTUlja0VTMG5XQlRNX25jZjJGQXpWbEJfSkxBMTBUbG11MVBqR1gwSnZoSVRhV1lhcE4zZEFxeUt4ekYwOVh1UGUya2tXaGVGTVdnd1FHS3JIVTBldXdjZS1Hcjc5bmk1TWhzTl93dEJjUElzeUFmMFpCRVZJLWs1NHlzajk3cTB2M1h6eGQ3T0dkZG1mNA?oc=5",
+        "published": "2026-12-14T22:00:02+00:00"
+      },
+      {
+        "team": 5,
+        "category": "medical",
+        "title": "Long-term absentee Justin Lerma returns for Borussia Dortmund",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd2FDTkFfNTNnRFJ3d0w1cGJJc1F4dHJxWjZXaUp5RU9lRmxkR2xTOG0yUEIta2IwMDZKcEJ6U2pjekxVaXhVSVFnRTFnV1h6dnczRU5ITlQwWmJ1OWNoNTdSbkN0NmVsY1JTQXpEamxEdnJWaEVvTnBJTDdOT0hwZk1rNkZQX1dxRjAzMDRmSTVuVzhaNkVLNE42MA?oc=5",
+        "published": "2026-12-14T18:37:00+00:00"
+      },
+      {
+        "team": 5,
+        "category": "medical",
+        "title": "Injury blow for Bundesliga leader Borussia Dortmund as Kobel sidelined until January",
+        "source": "Sportstar",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ0hsQzFMdHA2dk9SRDNsYnV0S09ZbWFBTHhNakJabDJlUXQzY21ZTWxNdlhoRXd3aXM0aTF1bTBuRkFfTFRueTdMSEV0Rkp4ZGd0elV5M2NLckpsV0FPNGNfVXhoZHJKSFhpdUJoenFBcnhCbVlRZ0dUVXpXY1dTWFdYaTN0NEs0a0lheEx6OWF0VmdhTkZrNHlwYWdidU9RcTU2REpheXhkeEs5eDU3ZEZlcE02VHZXOG0zYkdUYmxqRjhIdVV1dVNDR3psUWduWUwweklCRjU4c0NoX0k4SXlFdE9ZWHZN0gHvAUFVX3lxTE01STh6QnhvU3BpTzhYYllRQm5kMmpKMW5zeEZKWW5LRjhPcllCZ3AzdUdfT0NIQlQwbWxSOXpKQmloVXJCYi1iOTBzNFJIcV9jVV90d0JUOGNnMlhDV0xFN2RYLWoza0hubW5Eei0tSVNuWHlSR0NaR2xudEt3RkxYUjZDMDVJb1lCOXRtUzh6NjF2OGRTN0p5OF9NdUFkcmhCMnpPUTVJTEstZGlVYVdGb1lFSVRLOExBd2Y2Z01HVE40R3RDcl9FRUdNRUx5R3VUcXI0d3l3NjlZaHZ0Nm1oZWwyTmpGOTRZenpmLXk0?oc=5",
+        "published": "2026-12-10T08:00:00+00:00"
+      },
+      {
+        "team": 5,
+        "category": "bad",
+        "title": "Two goals conceded, two red cards: Borussia Dortmund hand out gifts in Leipzig and lose the \"Christmas title\"",
+        "source": "Goal.com",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWWNpdlk2VEtBWGdlSGM2SlNleXEySGt2MF9VWGNObkZldVFJOWFaZlJKUWR1bUx4S0VFamdXRnpzSUhsMDlOUTN0Q1RqZ0hnV21DZzdISzRWbGtjVGdEU1VfMFprMnFEWkNHd09Ba2hqbzV5cks2SUhMRThId2FkYUZkRkxoRHRFT09EdFZRcXFpZ0Z1SmtLUlNxUTJkRnliLU9KQkFwZ2RCZ0xqRFk4RXp5VllGMHgzVkp1Q3VEdV9LclJKSGk5U192OVhROTFxdEE1cVdjcUp4SVJZNHNYSmIzWWVLQTJPNnc?oc=5",
+        "published": "2026-12-19T18:25:52+00:00"
+      },
+      {
+        "team": 5,
+        "category": "bad",
+        "title": "Early goal and controversial Waldemar Anton red card in Leipzig leave Dortmund at risk of losing top spot",
+        "source": "Goal.com",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZGl5dnl4MGlwSUNQTUFGOG13V3BQcXc3VGJ2TXZ1STlHbGR1WVZ4RGEtU1R6Tm0wZ2JoOFZsU1E4SXJ2aHVUem04OFhlT1ktR0VTNFRIUk1lWUFlU1o0dTd3amViOWRZVGpXVURHb0UwWXJ1dUEyZjU3N3o0Z3hzMUdyclE5aWRrdmN3UDFTMTJZaWVnbXY1OG9VRVpoMDBPb1FFellsSDc3cDkzRU5VMVRoSXFnUGx1WkpkYjBoeXdYVE9OSTNJZTB6dEtXT3RnVHFQdkdaeTBIWWkwVUZqc1ViYUJBeVVPZVE?oc=5",
+        "published": "2026-12-19T18:25:52+00:00"
+      }
+    ]
+  }
 }
