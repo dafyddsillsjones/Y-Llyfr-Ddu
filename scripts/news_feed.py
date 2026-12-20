@@ -24,14 +24,14 @@ DOMAINS = {'bbc.com','bbc.co.uk','theguardian.com','skysports.com','standard.co.
  'the-independent.com','independent.co.uk','walesonline.co.uk','northwaleschronicle.co.uk','dailypost.co.uk',
  'marca.com','as.com','kicker.de','football-espana.net','laliga.com','legaseriea.it','si.com'}
 MEDICAL=re.compile(r'\b(?:injur\w*|suspend\w*|suspension\w*|fitness blow|fitness update|ruled out|sideline\w*|absen\w*|ban(?:ned|s)?)\b',re.I)
-BAD=re.compile(r'\b(?:scandal\w*|VAR|own[ -]goal\w*|red card\w*|sent off|penalty controversy|missed penalty|penalty miss|fine[ds]?|points deduction|misconduct|disciplinary|brawl)\b',re.I)
+BAD=re.compile(r'\b(?:scandal\w*|VAR|own[ -]goal\w*|red card\w*|sent off|penalty controversy|missed penalty|penalty miss|fine[ds]?|points deduction|misconduct|disciplinary|brawl|defeat|beaten|howler|blunder|loses|lost|loss|humiliat\w*)\b',re.I)
 EXCLUDE=re.compile(r'\b(?:odds|bet builder|betting tips|prediction|predicted xi|lineups? and odds|rugby|horse racing|basketball)\b',re.I)
 def allowed(url):
  host=urllib.parse.urlparse(url).hostname or ''
  return any(host==d or host.endswith('.'+d) for d in DOMAINS)
-def collect_team(i):
+def collect_team(i, broad=False):
  query,alias=TEAM_QUERIES[i]
- q=query+' (injury OR injured OR suspended OR ban OR scandal OR VAR OR "own goal" OR "red card") when:14d'
+ q=query+' when:14d' if broad else query+' (injury OR injured OR suspended OR ban OR scandal OR VAR OR "own goal" OR "red card") when:14d'
  url='https://news.google.com/rss/search?'+urllib.parse.urlencode({'q':q,'hl':'en-GB','gl':'GB','ceid':'GB:en'})
  root=ET.fromstring(fetch(url)); now=dt.datetime.now(dt.timezone.utc); out=[]
  for item in root.findall('.//item'):
@@ -47,7 +47,7 @@ def collect_team(i):
   except Exception:continue
   if published.tzinfo is None:published=published.replace(tzinfo=dt.timezone.utc)
   if not now-dt.timedelta(days=21)<=published<=now+dt.timedelta(days=1):continue
-  bucket='medical' if MEDICAL.search(title) else 'bad' if BAD.search(title) else None
+  bucket='medical' if MEDICAL.search(title) else 'bad' if BAD.search(title) else 'general' if broad else None
   if not bucket:continue
   out.append({'team':i,'category':bucket,'title':title,'source':name,'link':link,'published':published.isoformat()})
  seen=set(); result=[]
@@ -63,11 +63,19 @@ def refresh_news(previous):
  # Moderate rate; failed feeds keep previously fetched, dated headlines.
  for i in range(len(TEAM_QUERIES)):
   try:
-   rows=collect_team(i); statuses.append({'team':i,'ok':True,'count':len(rows)})
+   rows=collect_team(i)
+   try:
+    extra=collect_team(i,True)
+    seen={re.sub(r'\W+',' ',x['title'].lower()).strip() for x in rows}
+    rows.extend(x for x in extra if re.sub(r'\W+',' ',x['title'].lower()).strip() not in seen)
+    rows.sort(key=lambda x:x['published'],reverse=True)
+   except Exception:
+    rows.extend(x for x in existing if x['team']==i and x['category']=='general')
+   statuses.append({'team':i,'ok':True,'count':len(rows)})
   except Exception as e:
    rows=[r for r in existing if r['team']==i]
    statuses.append({'team':i,'ok':False,'count':len(rows),'error':str(e)})
-  for cat in ('medical','bad'):
+  for cat in ('medical','bad','general'):
    buckets.extend([x for x in rows if x['category']==cat][:4])
   time.sleep(0.5)
  return {'checked':now.isoformat(),'sources':statuses,'items':buckets}
